@@ -14,7 +14,7 @@ except:
     pass
 
 st.set_page_config(page_title="Weka Trainer", layout="wide")
-st.title("🤖 Train Dataset with Weka (CSV → ARFF Auto-Converter)")
+st.title("🤖 Train Dataset with Weka")
 
 st.markdown("""
 Upload a dataset to train using Weka algorithms.
